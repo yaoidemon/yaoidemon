@@ -1,5 +1,5 @@
 <div align="center">  
 
 ![](https://file.garden/aDT0Ck-AL1_uKJ4P/pixels/camp%20butt)  
-rt my pinned [twt](https://x.com/wantmyblood)  
+rt my pinned [twt](https://x.com/ouch36)  
 c+h OK! [ata](https://taku.atabook.org) [rentry](https://rentry.co/keel) 
